@@ -1,0 +1,16 @@
+node_modules
+.env
+storage.db
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+# Dependencies, builds, and local databases
+node_modules/
+.mastra/
+dist/
+*.db
+*.db-*
+*.sqlite*
+undefined
+undefined-*
